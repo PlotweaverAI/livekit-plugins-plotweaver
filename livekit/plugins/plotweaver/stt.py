@@ -5,7 +5,7 @@ import dataclasses
 import json
 import time
 from dataclasses import dataclass, field
-from typing import Any
+from typing import Any, cast
 from urllib.parse import urlencode
 
 import aiohttp
@@ -301,7 +301,7 @@ class SpeechStream(stt.SpeechStream):
             ) from None
         self._report_connection_acquired(time.perf_counter() - t0, False)
         self._configure_pending = bool(self._opts.keyterms)
-        return ws
+        return cast(aiohttp.ClientWebSocketResponse, ws)
 
     async def _run(self) -> None:
         drain_started = asyncio.Event()
