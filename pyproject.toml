@@ -9,7 +9,7 @@ description = "Plotweaver speech-to-text and text-to-speech for LiveKit Agents, 
 readme = "README.md"
 license = "Apache-2.0"
 requires-python = ">=3.10.0"
-authors = [{ name = "Shola Jegede" }]
+authors = [{ name = "PlotWeaver" }]
 keywords = ["livekit", "voice", "agents", "speech", "tts", "stt", "african-languages", "yoruba", "hausa", "igbo", "pidgin", "plotweaver"]
 classifiers = [
     "Intended Audience :: Developers",
